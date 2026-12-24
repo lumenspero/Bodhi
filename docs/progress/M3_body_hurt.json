@@ -1,0 +1,16 @@
+{
+  "seconds": 1.4,
+  "bake_fps": 120,
+  "keys": 169,
+  "back_deg": 24.0,
+  "twist_deg": 20.0,
+  "roll_deg": 6.0,
+  "twist_hz": 2.6,
+  "arm_gap_rest": -0.021838179771962923,
+  "arm_gap_min": -0.08329570129140715,
+  "arm_gap_min_frame": 2,
+  "arm_gap_min_bone": [
+    2,
+    "E31"
+  ]
+}

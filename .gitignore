@@ -1,0 +1,31 @@
+__pycache__/
+*.pyc
+node_modules/
+dist/
+coverage/
+/to_delete
+/renders_review/
+/claude outputs/
+/Claude outputs/
+
+# Licensed files that may not be published: Megascans textures and raw Mixamo animations. They live in
+# their own private repository (see .github/workflows/pages.yml).
+/private_assets/
+
+# Balk2 Connection Map
+/connection-map
+.balk2.json
+
+# Megascans (Fab Standard License): not redistributed. A copy is in private_assets/textures.
+/public/textures/
+
+# The Blender shader tests are tracked, but not the Megascans maps they use (see above), nor the two
+# painted textures that took their colours from those maps. The .blend files link to them by path.
+/blender_menu_scene/textures/ancient_temple_wall/
+/blender_menu_scene/textures/ancient_temple_wall_accent/
+/blender_menu_scene/textures/forest_moss_rock/
+/blender_menu_scene/textures/temple_stone_tiles/
+/blender_menu_scene/textures/paint/Floor_strokes.png
+/blender_menu_scene/textures/paint/Wall_strokes.png
+# Blender's own backups.
+/blender_menu_scene/**/*.blend[0-9]

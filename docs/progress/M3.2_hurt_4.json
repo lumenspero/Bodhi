@@ -1,0 +1,31 @@
+{
+  "arm": 4,
+  "action": "arm4_hurt",
+  "seconds": 1.5,
+  "bake_fps": 120,
+  "keys": 181,
+  "amplitude": 1.0,
+  "recoil_back": 0.18393850326538086,
+  "recoil_back_depths": 0.3,
+  "outer_bones": [
+    "E35",
+    "Bone.005",
+    "Bone.006",
+    "Bone.007",
+    "Bone.008",
+    "Bone.009"
+  ],
+  "back_signs": {
+    "E33": 1.0,
+    "E34": 1.0,
+    "E35": 1.0,
+    "Bone.005": -1.0,
+    "Bone.006": -1.0,
+    "Bone.007": -1.0,
+    "Bone.008": -1.0,
+    "Bone.009": -1.0,
+    "palm": -1.0
+  },
+  "nexus_limit": 0.5272270512420703,
+  "problem_frames": []
+}

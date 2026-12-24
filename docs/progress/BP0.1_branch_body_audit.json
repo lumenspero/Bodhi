@@ -1,0 +1,70 @@
+{
+  "file": "assets/source/Branch/branch t pose.glb",
+  "file_mib": 30.54,
+  "generator": "gltfpack 0.25",
+  "gltf_version": "2.0",
+  "extensions_used": [
+    "KHR_mesh_quantization",
+    "KHR_texture_transform",
+    "EXT_texture_webp"
+  ],
+  "nodes": 2,
+  "meshes": 1,
+  "primitives": [
+    {
+      "mesh": "mesh_0",
+      "index": 0,
+      "vertices": 605843,
+      "triangles": 1070472,
+      "material": 0,
+      "attributes": [
+        "NORMAL",
+        "POSITION",
+        "TEXCOORD_0"
+      ]
+    }
+  ],
+  "total_vertices": 605843,
+  "total_triangles": 1070472,
+  "bounds_min": [
+    -0.8494,
+    -0.9519,
+    -0.2075
+  ],
+  "bounds_max": [
+    0.8499,
+    0.9509,
+    0.2058
+  ],
+  "bounds_size": [
+    1.6993,
+    1.9027,
+    0.4132
+  ],
+  "materials": 1,
+  "textures": 3,
+  "images": [
+    {
+      "index": 0,
+      "mimeType": "image/webp",
+      "bytes": 1299804
+    },
+    {
+      "index": 1,
+      "mimeType": "image/webp",
+      "bytes": 136706
+    },
+    {
+      "index": 2,
+      "mimeType": "image/webp",
+      "bytes": 775350
+    }
+  ],
+  "skins": 0,
+  "animations": 0,
+  "warnings": [
+    "no skeleton and no animations: rigging is required before arm/player motion",
+    "file 30.5 MiB exceeds 25.0 MiB (Cloudflare Pages per-file limit)",
+    "single merged mesh: arms must be separated before rigging (M0.3)"
+  ]
+}

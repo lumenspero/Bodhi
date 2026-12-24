@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Pawn clips (debug)</title>
+    <style>
+      html,
+      body {
+        margin: 0;
+        height: 100%;
+        background: #050507;
+        overflow: hidden;
+        font-family: system-ui, sans-serif;
+        color: #d8e4ea;
+      }
+      canvas {
+        display: block;
+        width: 100vw;
+        height: 100vh;
+      }
+      #panel {
+        position: fixed;
+        top: 12px;
+        left: 12px;
+        width: 240px;
+        padding: 10px;
+        background: rgba(5, 5, 7, 0.82);
+        border: 1px solid #223;
+        border-radius: 6px;
+        box-sizing: border-box;
+      }
+      #panel h1 {
+        font-size: 14px;
+        margin: 0 0 8px;
+      }
+      #panel label,
+      #panel button,
+      #panel select {
+        font-size: 12px;
+        margin: 2px 0;
+      }
+      #panel .row {
+        display: flex;
+        gap: 6px;
+        align-items: center;
+        margin: 4px 0;
+      }
+      #status {
+        font: 12px monospace;
+        white-space: pre-line;
+        margin-top: 8px;
+        color: #9fb4bd;
+      }
+      #help {
+        font-size: 11px;
+        color: #7d8f98;
+        margin-top: 8px;
+      }
+    </style>
+  </head>
+  <body>
+    <canvas id="view"></canvas>
+    <div id="panel">
+      <h1>Pawn clips</h1>
+      <div class="row">
+        <label>Design</label>
+        <select id="design">
+          <option value="1">1 sweeping palm</option>
+          <option value="2">2 open palm</option>
+          <option value="3">3 grasping palm</option>
+        </select>
+      </div>
+      <div class="row">
+        <label>Count</label>
+        <select id="count">
+          <option value="1">1</option>
+          <option value="3">3</option>
+          <option value="6">6</option>
+        </select>
+        <label>HP</label>
+        <select id="hp">
+          <option value="1">1</option>
+          <option value="2">2</option>
+          <option value="3">3</option>
+        </select>
+      </div>
+      <div class="row">
+        <button id="spawn">Spawn</button>
+        <button id="clear">Clear</button>
+        <button id="reset">Reset player</button>
+      </div>
+      <div class="row">
+        <input id="auto" type="checkbox" />
+        <label for="auto">Auto spawn every 2.5 s</label>
+      </div>
+      <div id="status"></div>
+      <div id="help">WASD or arrows to walk, Shift to run. Click a pawn to hit it.</div>
+    </div>
+    <script type="module" src="/src/debug/pawn-clips.ts"></script>
+  </body>
+</html>

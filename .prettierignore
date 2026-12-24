@@ -1,0 +1,9 @@
+dist
+node_modules
+coverage
+public/models
+docs
+assets
+blender_menu_scene
+package-lock.json
+implementation_plan.md

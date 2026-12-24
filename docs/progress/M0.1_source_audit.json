@@ -1,0 +1,71 @@
+{
+  "file": "assets/source/Bodhi.glb",
+  "file_mib": 48.41,
+  "generator": "gltfpack 1.2",
+  "gltf_version": "2.0",
+  "extensions_used": [
+    "KHR_mesh_quantization",
+    "KHR_texture_transform",
+    "EXT_texture_webp"
+  ],
+  "nodes": 2,
+  "meshes": 1,
+  "primitives": [
+    {
+      "mesh": "mesh_0",
+      "index": 0,
+      "vertices": 1009943,
+      "triangles": 1839252,
+      "material": 0,
+      "attributes": [
+        "NORMAL",
+        "POSITION",
+        "TEXCOORD_0"
+      ]
+    }
+  ],
+  "total_vertices": 1009943,
+  "total_triangles": 1839252,
+  "bounds_min": [
+    -0.9521,
+    -0.9014,
+    -0.3689
+  ],
+  "bounds_max": [
+    0.9507,
+    0.9033,
+    0.3705
+  ],
+  "bounds_size": [
+    1.9028,
+    1.8047,
+    0.7394
+  ],
+  "materials": 1,
+  "textures": 3,
+  "images": [
+    {
+      "index": 0,
+      "mimeType": "image/webp",
+      "bytes": 211534
+    },
+    {
+      "index": 1,
+      "mimeType": "image/webp",
+      "bytes": 94438
+    },
+    {
+      "index": 2,
+      "mimeType": "image/webp",
+      "bytes": 104520
+    }
+  ],
+  "skins": 0,
+  "animations": 0,
+  "warnings": [
+    "no skeleton and no animations: rigging is required before arm/player motion",
+    "triangles 1,839,252 exceed budget 40,000",
+    "file 48.4 MiB exceeds 25.0 MiB (Cloudflare Pages per-file limit)",
+    "single merged mesh: arms must be separated before rigging (M0.3)"
+  ]
+}

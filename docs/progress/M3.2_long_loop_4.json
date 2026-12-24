@@ -1,0 +1,83 @@
+{
+  "arm": 4,
+  "action": "arm4_loop",
+  "total_frames": 2160,
+  "dynamic_segments": [
+    [
+      83,
+      276
+    ],
+    [
+      503,
+      831
+    ],
+    [
+      916,
+      1121
+    ],
+    [
+      1311,
+      1524
+    ]
+  ],
+  "rest_spread": {
+    "axis": "Z",
+    "deg": -12.000000000000002
+  },
+  "sway_start_bone": "E29",
+  "sway_bones": 12,
+  "dynamic_pattern": {
+    "sway_deg": 18.0,
+    "fore_deg": 0.0,
+    "phase": 0.0,
+    "wave_dir": 1
+  },
+  "minimal_pattern": {
+    "sway_deg": 7.0,
+    "fore_deg": 1.0,
+    "phase": 0.0,
+    "cycles": 2
+  },
+  "spine_bones": [
+    "E29",
+    "E30",
+    "E31",
+    "E32",
+    "E33",
+    "E34",
+    "E35",
+    "Bone.005",
+    "Bone.006",
+    "Bone.007",
+    "Bone.008",
+    "Bone.009"
+  ],
+  "fingers_thumb_to_pinky": [
+    [
+      "Bone.023",
+      "Bone.024",
+      "Bone.025"
+    ],
+    [
+      "Bone.020",
+      "Bone.021",
+      "Bone.022"
+    ],
+    [
+      "Bone.017",
+      "Bone.018",
+      "Bone.019"
+    ],
+    [
+      "Bone.014",
+      "Bone.015",
+      "Bone.016"
+    ],
+    [
+      "Bone.011",
+      "Bone.012",
+      "Bone.013"
+    ]
+  ],
+  "out": "/root/bw/idle/bodhi_arm_4_loop.blend"
+}

@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Bodhi clips (debug)</title>
+    <style>
+      html,
+      body {
+        margin: 0;
+        height: 100%;
+        background: #050507;
+        overflow: hidden;
+        font-family: system-ui, sans-serif;
+        color: #d8e4ea;
+      }
+      canvas#view {
+        display: block;
+        width: 100vw;
+        height: 100vh;
+      }
+      #panel {
+        position: fixed;
+        top: 12px;
+        left: 12px;
+        width: 410px;
+        max-height: calc(100vh - 170px);
+        overflow: auto;
+        padding: 10px;
+        background: rgba(5, 5, 7, 0.85);
+        border: 1px solid #223;
+        border-radius: 6px;
+        box-sizing: border-box;
+        font: 12px monospace;
+      }
+      #panel h1 {
+        font:
+          600 14px system-ui,
+          sans-serif;
+        margin: 0 0 6px;
+      }
+      #panel h2 {
+        font:
+          600 12px system-ui,
+          sans-serif;
+        margin: 12px 0 4px;
+        color: #9fb4c0;
+      }
+      #panel button {
+        margin: 2px 2px 2px 0;
+        padding: 3px 6px;
+        background: #101820;
+        color: inherit;
+        border: 1px solid #234;
+        border-radius: 3px;
+        cursor: pointer;
+        font: 12px monospace;
+      }
+      #panel button[aria-pressed='true'] {
+        background: #1d4a57;
+      }
+      #panel button:disabled {
+        opacity: 0.4;
+        cursor: default;
+      }
+      #panel select,
+      #panel input[type='number'] {
+        background: #101820;
+        color: inherit;
+        border: 1px solid #234;
+        font: 12px monospace;
+      }
+      .arm-row {
+        display: grid;
+        grid-template-columns: 44px 1fr 76px 48px 52px; /* name, state, idle level, one button per action */
+        gap: 4px;
+        align-items: center;
+        margin: 3px 0;
+      }
+      .arm-row .state {
+        white-space: pre;
+        font-size: 11px;
+      }
+      #status,
+      #stats {
+        white-space: pre-wrap;
+        font-size: 11px;
+      }
+      #log {
+        font-size: 11px;
+        max-height: 120px;
+        overflow: auto;
+        white-space: pre;
+        color: #c9a0a0;
+      }
+      #timeline {
+        position: fixed;
+        left: 12px;
+        bottom: 12px;
+        width: calc(100vw - 24px);
+        height: 140px;
+        background: rgba(5, 5, 7, 0.85);
+        border: 1px solid #223;
+        border-radius: 6px;
+      }
+    </style>
+  </head>
+  <body>
+    <canvas id="view"></canvas>
+    <div id="panel">
+      <h1>Bodhi clips</h1>
+      <div id="status">loading...</div>
+      <div id="controls"></div>
+    </div>
+    <canvas id="timeline"></canvas>
+    <script type="module" src="/src/debug/bodhi-clips.ts"></script>
+  </body>
+</html>

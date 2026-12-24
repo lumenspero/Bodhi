@@ -1,0 +1,167 @@
+{
+  "arm": 3,
+  "action": "arm3_block_rise",
+  "phase": "rise",
+  "frames": 12,
+  "game_scale": 5.53652,
+  "centre_blender": [
+    -0.00051,
+    0.01912
+  ],
+  "yaws": [
+    -75,
+    -50,
+    -25,
+    0,
+    25,
+    50,
+    75
+  ],
+  "dists": [
+    6.0,
+    10.0,
+    18.0,
+    45.0
+  ],
+  "centre_aim": [
+    0.0,
+    18.0
+  ],
+  "feed_max": 0.427,
+  "top_speed": 20.76387021525707,
+  "problem_frames": [],
+  "frames_detail": [
+    {
+      "frame": 1,
+      "raise": 0.0,
+      "pick": [
+        0.24,
+        1.0
+      ],
+      "feed": -0.0,
+      "roll": 1,
+      "issues": []
+    },
+    {
+      "frame": 6,
+      "raise": 0.0,
+      "pick": [
+        0.24,
+        1.0
+      ],
+      "feed": 0.002,
+      "roll": 0,
+      "issues": []
+    },
+    {
+      "frame": 11,
+      "raise": 0.0,
+      "pick": [
+        0.24,
+        1.0
+      ],
+      "feed": 0.023,
+      "roll": 1,
+      "issues": []
+    },
+    {
+      "frame": 16,
+      "raise": 0.0,
+      "pick": [
+        0.24,
+        1.0
+      ],
+      "feed": 0.083,
+      "roll": 3,
+      "issues": []
+    },
+    {
+      "frame": 21,
+      "raise": 0.0,
+      "pick": [
+        0.24,
+        1.0
+      ],
+      "feed": 0.171,
+      "roll": 1,
+      "issues": []
+    },
+    {
+      "frame": 26,
+      "raise": 0.0,
+      "pick": [
+        0.24,
+        1.0
+      ],
+      "feed": 0.284,
+      "roll": -4,
+      "issues": []
+    },
+    {
+      "frame": 31,
+      "raise": 0.0,
+      "pick": [
+        0.24,
+        1.0
+      ],
+      "feed": 0.377,
+      "roll": -12,
+      "issues": []
+    },
+    {
+      "frame": 36,
+      "raise": 0.0,
+      "pick": [
+        0.24,
+        1.0
+      ],
+      "feed": 0.408,
+      "roll": -20,
+      "issues": []
+    },
+    {
+      "frame": 41,
+      "raise": 0.016,
+      "pick": [
+        0.24,
+        1.0
+      ],
+      "feed": 0.413,
+      "roll": -31,
+      "issues": []
+    },
+    {
+      "frame": 46,
+      "raise": 0.08,
+      "pick": [
+        0.24,
+        1.0
+      ],
+      "feed": 0.427,
+      "roll": -40,
+      "issues": []
+    },
+    {
+      "frame": 51,
+      "raise": 0.094,
+      "pick": [
+        0.24,
+        1.0
+      ],
+      "feed": 0.393,
+      "roll": -44,
+      "issues": []
+    },
+    {
+      "frame": 56,
+      "raise": 0.1,
+      "pick": [
+        0.24,
+        1.0
+      ],
+      "feed": 0.375,
+      "roll": -44,
+      "issues": []
+    }
+  ]
+}

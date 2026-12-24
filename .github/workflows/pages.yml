@@ -1,0 +1,67 @@
+# Builds the game and publishes it to GitHub Pages on every push to main.
+#
+# The licensed files (Megascans textures) are not in this repository. They come from the private
+# repository Bodhi-private, read with a deploy key stored here as the secret PRIVATE_ASSETS_KEY.
+# Without the secret (a fork, say) the game still builds, with plain walls and floor.
+name: Publish the game
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: true
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    env:
+      HAS_PRIVATE_ASSETS: ${{ secrets.PRIVATE_ASSETS_KEY != '' }}
+    steps:
+      # Large source files stay in Git LFS and are not needed here; the game's own models are not in LFS.
+      - uses: actions/checkout@v6
+
+      - name: Fetch the licensed textures
+        if: env.HAS_PRIVATE_ASSETS == 'true'
+        uses: actions/checkout@v6
+        with:
+          repository: ${{ github.repository_owner }}/Bodhi-private
+          ssh-key: ${{ secrets.PRIVATE_ASSETS_KEY }}
+          path: private_assets
+
+      - name: Put the textures in place
+        if: env.HAS_PRIVATE_ASSETS == 'true'
+        run: |
+          mkdir -p public/textures
+          cp -r private_assets/textures/. public/textures/
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+
+      - run: npm ci
+      - run: npm test
+      - run: npm run build
+
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v4
+        with:
+          path: dist
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4

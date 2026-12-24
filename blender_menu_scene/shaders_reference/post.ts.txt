@@ -1,0 +1,107 @@
+import * as THREE from 'three';
+import {
+  BloomEffect,
+  Effect,
+  EffectComposer,
+  EffectPass,
+  RenderPass,
+  VignetteEffect,
+} from 'postprocessing';
+import type { QualityProfile } from '../core/quality';
+import { POST } from '../game/config';
+
+export interface PostStack {
+  readonly composer: EffectComposer;
+  setSize(width: number, height: number): void;
+  /** Sets bloom strength. A no-op on tiers without bloom. */
+  setBloomIntensity(intensity: number): void;
+  /** Scales the whole frame's brightness (1 is as rendered). */
+  setExposure(exposure: number): void;
+  /** Samples for multisample antialiasing on the scene render (0 off), for testing its cost. */
+  setMultisampling(samples: number): void;
+  /** Turns the ground fog and wall mist pass on or off, for testing its cost. */
+  setSceneEffectsEnabled(on: boolean): void;
+  render(): void;
+  dispose(): void;
+}
+
+/**
+ * Exposure: multiplies the frame's colour. The composer's last pass does not run three.js tone
+ * mapping, so the renderer's own exposure setting would have no effect here.
+ */
+class ExposureEffect extends Effect {
+  constructor(exposure = 1) {
+    super(
+      'ExposureEffect',
+      /* glsl */ `uniform float exposure;
+void mainImage(const in vec4 inputColor, const in vec2 uv, out vec4 outputColor) {
+  outputColor = vec4(inputColor.rgb * exposure, inputColor.a);
+}`,
+      { uniforms: new Map([['exposure', new THREE.Uniform(exposure)]]) },
+    );
+  }
+
+  set exposure(value: number) {
+    const uniform = this.uniforms.get('exposure');
+    if (uniform) uniform.value = Math.max(0, value);
+  }
+}
+
+/** Scene render, then bloom (medium and high only), exposure, then vignette. */
+export function createPostStack(
+  renderer: THREE.WebGLRenderer,
+  scene: THREE.Scene,
+  camera: THREE.Camera,
+  profile: QualityProfile,
+  sceneEffects: readonly Effect[] = [],
+): PostStack {
+  const composer = new EffectComposer(renderer, { multisampling: 4 });
+  composer.addPass(new RenderPass(scene, camera));
+  // Scene effects (ground fog) run first, so bloom and vignette apply on top of them.
+  const scenePass = sceneEffects.length > 0 ? new EffectPass(camera, ...sceneEffects) : null;
+  if (scenePass) composer.addPass(scenePass);
+
+  const vignette = new VignetteEffect({
+    darkness: POST.vignetteDarkness,
+    offset: POST.vignetteOffset,
+  });
+  const effects: Effect[] = [];
+  const exposure = new ExposureEffect();
+  let bloom: BloomEffect | null = null;
+  if (profile.bloom) {
+    bloom = new BloomEffect({
+      intensity: POST.bloomIntensity,
+      luminanceThreshold: POST.bloomThreshold,
+      luminanceSmoothing: POST.bloomSmoothing,
+      mipmapBlur: true,
+    });
+    effects.push(bloom);
+  }
+  effects.push(exposure, vignette);
+  composer.addPass(new EffectPass(camera, ...effects));
+
+  return {
+    composer,
+    setSize(width, height) {
+      composer.setSize(width, height);
+    },
+    setBloomIntensity(intensity) {
+      if (bloom !== null) bloom.intensity = intensity;
+    },
+    setExposure(value) {
+      exposure.exposure = value;
+    },
+    setMultisampling(samples) {
+      composer.multisampling = samples;
+    },
+    setSceneEffectsEnabled(on) {
+      if (scenePass) scenePass.enabled = on;
+    },
+    render() {
+      composer.render();
+    },
+    dispose() {
+      composer.dispose();
+    },
+  };
+}

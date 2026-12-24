@@ -1,0 +1,194 @@
+{
+  "arm": 2,
+  "action": "arm2_block_rise",
+  "phase": "rise",
+  "frames": 12,
+  "game_scale": 5.53652,
+  "centre_blender": [
+    -0.00051,
+    0.01912
+  ],
+  "yaws": [
+    -75,
+    -50,
+    -25,
+    0,
+    25,
+    50,
+    75
+  ],
+  "dists": [
+    6.0,
+    10.0,
+    18.0,
+    45.0
+  ],
+  "centre_aim": [
+    0.0,
+    18.0
+  ],
+  "feed_max": 0.702,
+  "top_speed": 21.405604292968636,
+  "problem_frames": [
+    11,
+    16,
+    21
+  ],
+  "frames_detail": [
+    {
+      "frame": 1,
+      "raise": 0.0,
+      "pick": [
+        0.24,
+        1.0
+      ],
+      "feed": -0.0,
+      "roll": 0,
+      "issues": []
+    },
+    {
+      "frame": 6,
+      "raise": 0.0,
+      "pick": [
+        0.24,
+        1.0
+      ],
+      "feed": 0.002,
+      "roll": 1,
+      "issues": []
+    },
+    {
+      "frame": 11,
+      "raise": 0.6,
+      "pick": [
+        0.24,
+        1.0
+      ],
+      "feed": 0.027,
+      "roll": 5,
+      "issues": [
+        [
+          "body",
+          "E31",
+          0.011
+        ]
+      ]
+    },
+    {
+      "frame": 16,
+      "raise": 0.62,
+      "pick": [
+        0.24,
+        1.0
+      ],
+      "feed": 0.098,
+      "roll": 12,
+      "issues": [
+        [
+          "body",
+          "E30",
+          0.024
+        ],
+        [
+          "body",
+          "E31",
+          0.016
+        ]
+      ]
+    },
+    {
+      "frame": 21,
+      "raise": 0.62,
+      "pick": [
+        0.24,
+        1.0
+      ],
+      "feed": 0.205,
+      "roll": 18,
+      "issues": [
+        [
+          "body",
+          "E29",
+          0.016
+        ]
+      ]
+    },
+    {
+      "frame": 26,
+      "raise": 0.62,
+      "pick": [
+        0.24,
+        1.0
+      ],
+      "feed": 0.352,
+      "roll": 19,
+      "issues": []
+    },
+    {
+      "frame": 31,
+      "raise": 0.62,
+      "pick": [
+        0.24,
+        1.0
+      ],
+      "feed": 0.492,
+      "roll": 14,
+      "issues": []
+    },
+    {
+      "frame": 36,
+      "raise": 0.29,
+      "pick": [
+        0.24,
+        1.0
+      ],
+      "feed": 0.47,
+      "roll": 11,
+      "issues": []
+    },
+    {
+      "frame": 41,
+      "raise": 0.336,
+      "pick": [
+        0.24,
+        1.0
+      ],
+      "feed": 0.569,
+      "roll": -7,
+      "issues": []
+    },
+    {
+      "frame": 46,
+      "raise": 0.405,
+      "pick": [
+        0.24,
+        1.0
+      ],
+      "feed": 0.689,
+      "roll": -21,
+      "issues": []
+    },
+    {
+      "frame": 51,
+      "raise": 0.441,
+      "pick": [
+        0.24,
+        1.0
+      ],
+      "feed": 0.702,
+      "roll": -24,
+      "issues": []
+    },
+    {
+      "frame": 56,
+      "raise": 0.45,
+      "pick": [
+        0.24,
+        1.0
+      ],
+      "feed": 0.694,
+      "roll": -24,
+      "issues": []
+    }
+  ]
+}

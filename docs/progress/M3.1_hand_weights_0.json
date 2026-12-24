@@ -1,0 +1,25 @@
+{
+  "mesh": "bodhi_arm_0",
+  "rig": "Armature",
+  "hand_vertices_reweighted": 906,
+  "total_vertices": 2821,
+  "hand_bones": [
+    "Bone.010",
+    "Bone.011",
+    "Bone.012",
+    "Bone.013",
+    "Bone.014",
+    "Bone.015",
+    "Bone.016",
+    "Bone.017",
+    "Bone.018",
+    "Bone.019",
+    "Bone.020",
+    "Bone.021",
+    "Bone.022",
+    "Bone.023",
+    "Bone.024",
+    "palm"
+  ],
+  "out": "assets\\work\\rig\\bodhi_arm_0_handfix.blend"
+}

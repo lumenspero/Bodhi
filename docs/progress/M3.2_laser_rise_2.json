@@ -1,0 +1,272 @@
+{
+  "arm": 2,
+  "action": "arm2_laser_rise",
+  "phase": "rise",
+  "frames": 30,
+  "depth": 0.6131284832954407,
+  "game_scale": 5.536522261337779,
+  "fingertip": "Bone.016",
+  "fingertip_length": 0.062223177403211594,
+  "knuckle": "Bone.014",
+  "centre_blender": [
+    -0.0005100667476654053,
+    0.019123494625091553
+  ],
+  "aim_height": 1.0,
+  "aim_yaws": [
+    -90,
+    -75,
+    -60,
+    -45,
+    -30,
+    -15,
+    0,
+    15,
+    30,
+    45,
+    60,
+    75,
+    90
+  ],
+  "aim_dists": [
+    5.0,
+    8.0,
+    12.0,
+    18.0,
+    25.0,
+    34.0,
+    45.0
+  ],
+  "centre_aim": [
+    0.0,
+    25.0
+  ],
+  "aim_poses": [],
+  "target_depths": {
+    "x": 0.0,
+    "dist": 1.9
+  },
+  "target_world": [
+    -0.000457078218460083,
+    -1.5076388120651245,
+    -0.9022995829582214
+  ],
+  "visible_length_rest": 0.9221810122765703,
+  "hidden_length": 2.12406455919678,
+  "feed_max": 0.17261522051238942,
+  "feed_min": -0.0,
+  "nexus_limit_rest": 0.6134723761401383,
+  "problem_frames": [],
+  "frames_detail": [
+    {
+      "frame": 1,
+      "raise": 0.0,
+      "feed": -0.0,
+      "hand_above_ground": 1.4542,
+      "issues": []
+    },
+    {
+      "frame": 2,
+      "raise": 0.0,
+      "feed": 0.0,
+      "hand_above_ground": 1.4546,
+      "issues": []
+    },
+    {
+      "frame": 3,
+      "raise": 0.0,
+      "feed": 0.005,
+      "hand_above_ground": 1.46,
+      "issues": []
+    },
+    {
+      "frame": 4,
+      "raise": 0.0,
+      "feed": 0.019,
+      "hand_above_ground": 1.4765,
+      "issues": []
+    },
+    {
+      "frame": 5,
+      "raise": 0.0,
+      "feed": 0.042,
+      "hand_above_ground": 1.5032,
+      "issues": []
+    },
+    {
+      "frame": 6,
+      "raise": 0.0,
+      "feed": 0.066,
+      "hand_above_ground": 1.5197,
+      "issues": []
+    },
+    {
+      "frame": 7,
+      "raise": 0.0,
+      "feed": 0.085,
+      "hand_above_ground": 1.5225,
+      "issues": []
+    },
+    {
+      "frame": 8,
+      "raise": 0.0,
+      "feed": 0.101,
+      "hand_above_ground": 1.522,
+      "issues": []
+    },
+    {
+      "frame": 9,
+      "raise": 0.0,
+      "feed": 0.112,
+      "hand_above_ground": 1.5172,
+      "issues": []
+    },
+    {
+      "frame": 10,
+      "raise": 0.0,
+      "feed": 0.117,
+      "hand_above_ground": 1.5056,
+      "issues": []
+    },
+    {
+      "frame": 11,
+      "raise": 0.0,
+      "feed": 0.115,
+      "hand_above_ground": 1.4836,
+      "issues": []
+    },
+    {
+      "frame": 12,
+      "raise": 0.0,
+      "feed": 0.111,
+      "hand_above_ground": 1.4524,
+      "issues": []
+    },
+    {
+      "frame": 13,
+      "raise": 0.0,
+      "feed": 0.105,
+      "hand_above_ground": 1.4184,
+      "issues": []
+    },
+    {
+      "frame": 14,
+      "raise": 0.0,
+      "feed": 0.101,
+      "hand_above_ground": 1.3888,
+      "issues": []
+    },
+    {
+      "frame": 15,
+      "raise": 0.0,
+      "feed": 0.098,
+      "hand_above_ground": 1.3692,
+      "issues": []
+    },
+    {
+      "frame": 16,
+      "raise": 0.0,
+      "feed": 0.099,
+      "hand_above_ground": 1.3601,
+      "issues": []
+    },
+    {
+      "frame": 17,
+      "raise": 0.0,
+      "feed": 0.103,
+      "hand_above_ground": 1.3439,
+      "issues": []
+    },
+    {
+      "frame": 18,
+      "raise": 0.0,
+      "feed": 0.109,
+      "hand_above_ground": 1.3234,
+      "issues": []
+    },
+    {
+      "frame": 19,
+      "raise": 0.0,
+      "feed": 0.115,
+      "hand_above_ground": 1.3063,
+      "issues": []
+    },
+    {
+      "frame": 20,
+      "raise": 0.0,
+      "feed": 0.115,
+      "hand_above_ground": 1.2857,
+      "issues": []
+    },
+    {
+      "frame": 21,
+      "raise": 0.0,
+      "feed": 0.113,
+      "hand_above_ground": 1.2655,
+      "issues": []
+    },
+    {
+      "frame": 22,
+      "raise": 0.0,
+      "feed": 0.113,
+      "hand_above_ground": 1.2417,
+      "issues": []
+    },
+    {
+      "frame": 23,
+      "raise": 0.0,
+      "feed": 0.117,
+      "hand_above_ground": 1.2157,
+      "issues": []
+    },
+    {
+      "frame": 24,
+      "raise": 0.0,
+      "feed": 0.123,
+      "hand_above_ground": 1.1878,
+      "issues": []
+    },
+    {
+      "frame": 25,
+      "raise": 0.0,
+      "feed": 0.133,
+      "hand_above_ground": 1.1602,
+      "issues": []
+    },
+    {
+      "frame": 26,
+      "raise": 0.0,
+      "feed": 0.144,
+      "hand_above_ground": 1.1346,
+      "issues": []
+    },
+    {
+      "frame": 27,
+      "raise": 0.0,
+      "feed": 0.155,
+      "hand_above_ground": 1.1124,
+      "issues": []
+    },
+    {
+      "frame": 28,
+      "raise": 0.0,
+      "feed": 0.165,
+      "hand_above_ground": 1.0948,
+      "issues": []
+    },
+    {
+      "frame": 29,
+      "raise": 0.0,
+      "feed": 0.171,
+      "hand_above_ground": 1.0833,
+      "issues": []
+    },
+    {
+      "frame": 30,
+      "raise": 0.0,
+      "feed": 0.173,
+      "hand_above_ground": 1.0792,
+      "issues": []
+    }
+  ]
+}

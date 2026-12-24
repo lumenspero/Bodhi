@@ -1,0 +1,131 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Bodhi's revival (debug)</title>
+    <style>
+      html,
+      body {
+        margin: 0;
+        height: 100%;
+        background: #050507;
+        overflow: hidden;
+        font:
+          12px/1.35 system-ui,
+          sans-serif;
+        color: #ead4d0;
+      }
+      canvas {
+        display: block;
+        width: 100vw;
+        height: 100vh;
+      }
+      #panel {
+        position: fixed;
+        top: 12px;
+        left: 12px;
+        width: 290px;
+        max-height: calc(100vh - 110px);
+        overflow-y: auto;
+        box-sizing: border-box;
+        padding: 12px 14px;
+        background: rgba(12, 8, 8, 0.88);
+        border: 1px solid #7d3a35;
+        user-select: none;
+      }
+      #panel[hidden],
+      #timeline[hidden] {
+        display: none;
+      }
+      h1 {
+        margin: 0 0 8px;
+        font-size: 13px;
+      }
+      summary {
+        margin: 10px 0 4px;
+        font-weight: 600;
+        color: #e8988c;
+        cursor: pointer;
+      }
+      label.slider {
+        display: grid;
+        grid-template-columns: 1fr auto;
+        margin: 7px 0;
+      }
+      label.slider input {
+        grid-column: 1 / 3;
+        width: 100%;
+        margin: 2px 0 0;
+      }
+      input {
+        accent-color: #e0584a;
+      }
+      label.row {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        margin: 7px 0;
+      }
+      button {
+        margin: 4px 4px 0 0;
+        padding: 5px 9px;
+        background: #2a1614;
+        color: inherit;
+        border: 1px solid #7d3a35;
+        font: inherit;
+        cursor: pointer;
+      }
+      button:hover,
+      button[aria-pressed='true'] {
+        background: #58261f;
+      }
+      #status {
+        margin-top: 10px;
+        color: #b89a95;
+        white-space: pre-line;
+      }
+      #timeline {
+        position: fixed;
+        left: 12px;
+        right: 12px;
+        bottom: 12px;
+        padding: 8px 14px;
+        background: rgba(12, 8, 8, 0.88);
+        border: 1px solid #7d3a35;
+      }
+      #timeline input {
+        width: 100%;
+        margin: 4px 0;
+      }
+      #phases {
+        display: flex;
+        height: 16px;
+      }
+      #phases span {
+        overflow: hidden;
+        text-align: center;
+        border-left: 1px solid #7d3a35;
+        color: #b89a95;
+      }
+      #phases span.on {
+        background: #58261f;
+        color: #fff;
+      }
+    </style>
+  </head>
+  <body>
+    <canvas id="view"></canvas>
+    <div id="panel">
+      <h1>Bodhi's revival</h1>
+      <div id="controls"></div>
+      <div id="sliders"></div>
+      <div id="status">loading...</div>
+    </div>
+    <div id="timeline">
+      <div id="phases"></div>
+      <input id="scrub" type="range" min="0" max="1" step="0.001" value="0" aria-label="Time" />
+    </div>
+    <script type="module" src="/src/debug/revival-clips.ts"></script>
+  </body>
+</html>

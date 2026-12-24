@@ -1,0 +1,75 @@
+{
+  "arm": 2,
+  "action": "arm2_loop",
+  "total_frames": 2160,
+  "dynamic_segments": [
+    [
+      523,
+      679
+    ],
+    [
+      911,
+      1078
+    ],
+    [
+      1327,
+      1534
+    ]
+  ],
+  "rest_spread": {
+    "axis": null,
+    "deg": 0.0
+  },
+  "dynamic_pattern": {
+    "sway_deg": 8.0,
+    "fore_deg": 16.0,
+    "phase": 3.1,
+    "wave_dir": -1
+  },
+  "minimal_pattern": {
+    "sway_deg": 8.0,
+    "fore_deg": 3.0,
+    "phase": 2.0,
+    "cycles": 2
+  },
+  "spine_bones": [
+    "Bone",
+    "Bone.001",
+    "Bone.002",
+    "Bone.003",
+    "Bone.004",
+    "Bone.005",
+    "Bone.006",
+    "Bone.007",
+    "Bone.008",
+    "Bone.009"
+  ],
+  "fingers_thumb_to_pinky": [
+    [
+      "Bone.011",
+      "Bone.012",
+      "Bone.013"
+    ],
+    [
+      "Bone.014",
+      "Bone.015",
+      "Bone.016"
+    ],
+    [
+      "Bone.017",
+      "Bone.018",
+      "Bone.019"
+    ],
+    [
+      "Bone.020",
+      "Bone.021",
+      "Bone.022"
+    ],
+    [
+      "Bone.023",
+      "Bone.024",
+      "Bone.025"
+    ]
+  ],
+  "out": "assets/work/anim/bodhi_arm_2_loop.blend"
+}

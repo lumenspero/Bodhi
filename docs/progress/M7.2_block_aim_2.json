@@ -1,0 +1,412 @@
+{
+  "arm": 2,
+  "action": "arm2_block_aim",
+  "phase": "aim",
+  "frames": 28,
+  "game_scale": 5.53652,
+  "centre_blender": [
+    -0.00051,
+    0.01912
+  ],
+  "yaws": [
+    -75,
+    -50,
+    -25,
+    0,
+    25,
+    50,
+    75
+  ],
+  "dists": [
+    6.0,
+    10.0,
+    18.0,
+    45.0
+  ],
+  "centre_aim": [
+    0.0,
+    18.0
+  ],
+  "feed_max": 0.861,
+  "top_speed": 0.0,
+  "problem_frames": [
+    7
+  ],
+  "frames_detail": [
+    {
+      "frame": 1,
+      "raise": 0.8,
+      "pick": [
+        0.36,
+        1.0
+      ],
+      "feed": 0.82,
+      "roll": -5,
+      "issues": [],
+      "yaw": -75,
+      "dist": 6.0
+    },
+    {
+      "frame": 2,
+      "raise": 0.8,
+      "pick": [
+        0.24,
+        1.0
+      ],
+      "feed": 0.861,
+      "roll": -8,
+      "issues": [],
+      "yaw": -50,
+      "dist": 6.0
+    },
+    {
+      "frame": 3,
+      "raise": 0.6,
+      "pick": [
+        0.24,
+        1.0
+      ],
+      "feed": 0.813,
+      "roll": -16,
+      "issues": [],
+      "yaw": -25,
+      "dist": 6.0
+    },
+    {
+      "frame": 4,
+      "raise": 0.6,
+      "pick": [
+        0.24,
+        1.0
+      ],
+      "feed": 0.853,
+      "roll": -21,
+      "issues": [],
+      "yaw": 0,
+      "dist": 6.0
+    },
+    {
+      "frame": 5,
+      "raise": 0.45,
+      "pick": [
+        0.24,
+        1.0
+      ],
+      "feed": 0.675,
+      "roll": -25,
+      "issues": [],
+      "yaw": 25,
+      "dist": 6.0
+    },
+    {
+      "frame": 6,
+      "raise": 0.3,
+      "pick": [
+        0.27,
+        1.0
+      ],
+      "feed": 0.459,
+      "roll": -27,
+      "issues": [],
+      "yaw": 50,
+      "dist": 6.0
+    },
+    {
+      "frame": 7,
+      "raise": 0.1,
+      "pick": [
+        0.36,
+        1.0
+      ],
+      "feed": 0.21,
+      "roll": -18,
+      "issues": [
+        [
+          "body",
+          "Bone.022",
+          0.052
+        ],
+        [
+          "body",
+          "Bone.025",
+          0.025
+        ]
+      ],
+      "yaw": 75,
+      "dist": 6.0
+    },
+    {
+      "frame": 8,
+      "raise": 0.6,
+      "pick": [
+        0.3,
+        1.0
+      ],
+      "feed": 0.628,
+      "roll": -1,
+      "issues": [],
+      "yaw": -75,
+      "dist": 10.0
+    },
+    {
+      "frame": 9,
+      "raise": 0.6,
+      "pick": [
+        0.24,
+        1.0
+      ],
+      "feed": 0.711,
+      "roll": -8,
+      "issues": [],
+      "yaw": -50,
+      "dist": 10.0
+    },
+    {
+      "frame": 10,
+      "raise": 0.6,
+      "pick": [
+        0.24,
+        1.0
+      ],
+      "feed": 0.81,
+      "roll": -16,
+      "issues": [],
+      "yaw": -25,
+      "dist": 10.0
+    },
+    {
+      "frame": 11,
+      "raise": 0.45,
+      "pick": [
+        0.24,
+        1.0
+      ],
+      "feed": 0.714,
+      "roll": -23,
+      "issues": [],
+      "yaw": 0,
+      "dist": 10.0
+    },
+    {
+      "frame": 12,
+      "raise": 0.45,
+      "pick": [
+        0.24,
+        1.0
+      ],
+      "feed": 0.667,
+      "roll": -29,
+      "issues": [],
+      "yaw": 25,
+      "dist": 10.0
+    },
+    {
+      "frame": 13,
+      "raise": 0.3,
+      "pick": [
+        0.24,
+        1.0
+      ],
+      "feed": 0.43,
+      "roll": -36,
+      "issues": [],
+      "yaw": 50,
+      "dist": 10.0
+    },
+    {
+      "frame": 14,
+      "raise": 0.3,
+      "pick": [
+        0.36,
+        1.0
+      ],
+      "feed": 0.388,
+      "roll": -21,
+      "issues": [],
+      "yaw": 75,
+      "dist": 10.0
+    },
+    {
+      "frame": 15,
+      "raise": 0.6,
+      "pick": [
+        0.27,
+        1.0
+      ],
+      "feed": 0.612,
+      "roll": 3,
+      "issues": [],
+      "yaw": -75,
+      "dist": 18.0
+    },
+    {
+      "frame": 16,
+      "raise": 0.6,
+      "pick": [
+        0.24,
+        1.0
+      ],
+      "feed": 0.711,
+      "roll": -7,
+      "issues": [],
+      "yaw": -50,
+      "dist": 18.0
+    },
+    {
+      "frame": 17,
+      "raise": 0.45,
+      "pick": [
+        0.24,
+        1.0
+      ],
+      "feed": 0.672,
+      "roll": -16,
+      "issues": [],
+      "yaw": -25,
+      "dist": 18.0
+    },
+    {
+      "frame": 18,
+      "raise": 0.45,
+      "pick": [
+        0.24,
+        1.0
+      ],
+      "feed": 0.694,
+      "roll": -24,
+      "issues": [],
+      "yaw": 0,
+      "dist": 18.0
+    },
+    {
+      "frame": 19,
+      "raise": 0.45,
+      "pick": [
+        0.24,
+        1.0
+      ],
+      "feed": 0.65,
+      "roll": -31,
+      "issues": [],
+      "yaw": 25,
+      "dist": 18.0
+    },
+    {
+      "frame": 20,
+      "raise": 0.3,
+      "pick": [
+        0.24,
+        1.0
+      ],
+      "feed": 0.426,
+      "roll": -39,
+      "issues": [],
+      "yaw": 50,
+      "dist": 18.0
+    },
+    {
+      "frame": 21,
+      "raise": 0.2,
+      "pick": [
+        0.3,
+        1.0
+      ],
+      "feed": 0.26,
+      "roll": -36,
+      "issues": [],
+      "yaw": 75,
+      "dist": 18.0
+    },
+    {
+      "frame": 22,
+      "raise": 0.6,
+      "pick": [
+        0.24,
+        1.0
+      ],
+      "feed": 0.585,
+      "roll": 8,
+      "issues": [],
+      "yaw": -75,
+      "dist": 45.0
+    },
+    {
+      "frame": 23,
+      "raise": 0.6,
+      "pick": [
+        0.24,
+        1.0
+      ],
+      "feed": 0.705,
+      "roll": -6,
+      "issues": [],
+      "yaw": -50,
+      "dist": 45.0
+    },
+    {
+      "frame": 24,
+      "raise": 0.45,
+      "pick": [
+        0.24,
+        1.0
+      ],
+      "feed": 0.655,
+      "roll": -16,
+      "issues": [],
+      "yaw": -25,
+      "dist": 45.0
+    },
+    {
+      "frame": 25,
+      "raise": 0.45,
+      "pick": [
+        0.24,
+        1.0
+      ],
+      "feed": 0.672,
+      "roll": -25,
+      "issues": [],
+      "yaw": 0,
+      "dist": 45.0
+    },
+    {
+      "frame": 26,
+      "raise": 0.45,
+      "pick": [
+        0.24,
+        1.0
+      ],
+      "feed": 0.631,
+      "roll": -34,
+      "issues": [],
+      "yaw": 25,
+      "dist": 45.0
+    },
+    {
+      "frame": 27,
+      "raise": 0.3,
+      "pick": [
+        0.24,
+        1.0
+      ],
+      "feed": 0.418,
+      "roll": -42,
+      "issues": [],
+      "yaw": 50,
+      "dist": 45.0
+    },
+    {
+      "frame": 28,
+      "raise": 0.3,
+      "pick": [
+        0.3,
+        1.0
+      ],
+      "feed": 0.341,
+      "roll": -41,
+      "issues": [],
+      "yaw": 75,
+      "dist": 45.0
+    }
+  ]
+}

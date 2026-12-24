@@ -1,0 +1,52 @@
+{
+  "arm_0": {
+    "file": "assets\\work\\rig\\arms\\bodhi_arm_0.blend",
+    "objects": [
+      "Armature 0",
+      "arm0_f0_base",
+      "arm0_f0_tip",
+      "arm0_f1_base",
+      "arm0_f1_tip",
+      "arm0_f2_base",
+      "arm0_f2_tip",
+      "arm0_f3_base",
+      "arm0_f3_tip",
+      "arm0_f4_base",
+      "arm0_f4_tip",
+      "bodhi_arm_0"
+    ],
+    "armature": "armature from Armature modifier"
+  },
+  "arm_1": {
+    "file": "assets\\work\\rig\\arms\\bodhi_arm_1.blend",
+    "objects": [
+      "Armature 1",
+      "bodhi_arm_1"
+    ],
+    "armature": "armature found by name 'Armature 1', no modifier yet"
+  },
+  "arm_2": {
+    "file": "assets\\work\\rig\\arms\\bodhi_arm_2.blend",
+    "objects": [
+      "Armature 2",
+      "bodhi_arm_2"
+    ],
+    "armature": "armature found by name 'Armature 2', no modifier yet"
+  },
+  "arm_3": {
+    "file": "assets\\work\\rig\\arms\\bodhi_arm_3.blend",
+    "objects": [
+      "Armature 3",
+      "bodhi_arm_3"
+    ],
+    "armature": "armature found by name 'Armature 3', no modifier yet"
+  },
+  "arm_4": {
+    "file": "assets\\work\\rig\\arms\\bodhi_arm_4.blend",
+    "objects": [
+      "Armature 4",
+      "bodhi_arm_4"
+    ],
+    "armature": "armature found by name 'Armature 4', no modifier yet"
+  }
+}

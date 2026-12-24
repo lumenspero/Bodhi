@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Branch clips (debug)</title>
+    <style>
+      html,
+      body {
+        margin: 0;
+        height: 100%;
+        background: #050507;
+        overflow: hidden;
+        font-family: system-ui, sans-serif;
+        color: #d8e4ea;
+      }
+      canvas {
+        display: block;
+        width: 100vw;
+        height: 100vh;
+      }
+      #panel {
+        position: fixed;
+        top: 12px;
+        left: 12px;
+        width: 220px;
+        max-height: calc(100vh - 24px);
+        overflow: auto;
+        padding: 10px;
+        background: rgba(5, 5, 7, 0.82);
+        border: 1px solid #223;
+        border-radius: 6px;
+        box-sizing: border-box;
+      }
+      #panel h1 {
+        font-size: 14px;
+        margin: 0 0 8px;
+      }
+      #status {
+        font: 12px monospace;
+        margin: 8px 0;
+        white-space: pre-wrap;
+      }
+      #panel button {
+        display: block;
+        width: 100%;
+        margin: 2px 0;
+        padding: 4px 6px;
+        text-align: left;
+        background: #101820;
+        color: inherit;
+        border: 1px solid #234;
+        border-radius: 3px;
+        cursor: pointer;
+        font: 12px monospace;
+      }
+      #parts label {
+        display: block;
+        font: 11px monospace;
+        margin: 4px 0;
+      }
+      #parts h2 {
+        font-size: 12px;
+        margin: 10px 0 4px;
+      }
+      #panel button[aria-pressed='true'] {
+        background: #1d4a57;
+      }
+    </style>
+  </head>
+  <body>
+    <canvas id="view"></canvas>
+    <div id="panel">
+      <h1>Branch clips</h1>
+      <div id="status">loading...</div>
+      <button id="replay" type="button">Replay</button>
+      <nav id="clips"></nav>
+      <h2 id="parts-title">Parts</h2>
+      <div id="parts"></div>
+    </div>
+    <script type="module" src="/src/debug/branch-clips.ts"></script>
+  </body>
+</html>

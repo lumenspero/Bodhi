@@ -1,0 +1,27 @@
+{
+  "arm": 1,
+  "bones": 16,
+  "bone_names": [
+    "spine_00",
+    "spine_01",
+    "spine_02",
+    "spine_03",
+    "spine_04",
+    "spine_05",
+    "spine_06",
+    "spine_07",
+    "spine_08",
+    "spine_09",
+    "spine_10",
+    "spine_11",
+    "spine_12",
+    "spine_13",
+    "palm",
+    "eye_socket"
+  ],
+  "fingers_found": 0,
+  "eye_anchored": false,
+  "method": "ARMATURE_AUTO",
+  "unweighted_vertices": 0,
+  "max_influences": 5
+}
